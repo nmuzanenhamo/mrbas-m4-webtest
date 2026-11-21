@@ -1,1 +1,1 @@
-{"rootDirectory": "../escape"}
+{"builder":"dockerfile","dockerfilePath":"Dockerfile","rootDirectory":".","healthCheck":{"path":"/healthz","status":200},"replicas":1}
