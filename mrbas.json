@@ -1,0 +1,14 @@
+{
+  "builder": "dockerfile",
+  "dockerfilePath": "Dockerfile",
+  "rootDirectory": ".",
+  "watchPaths": ["app/**", "server.js"],
+  "startCommand": ["node", "server.js"],
+  "healthCheck": { "path": "/healthz", "status": 200 },
+  "restartPolicy": "unless-stopped",
+  "testCommand": ["echo", "no tests"],
+  "replicas": 2,
+  "cronSchedules": [
+    { "name": "heartbeat", "schedule": "*/5 * * * *", "argv": ["echo", "from file"] }
+  ]
+}
