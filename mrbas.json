@@ -1,1 +1,1 @@
-{"dockerfilePath": "Dockerfile", "secrets": {"API_KEY": "x"}, "rootDirectory": "../escape"}
+{"rootDirectory": "../escape"}
